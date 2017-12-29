@@ -1,7 +1,0 @@
-* [[Feature list|Feature list]]
-* [[UI Sketches|UI Sketches]]
-* [[Domain Analysis|Domain Analysis]]
-* [[Use Cases|Use Cases]]
-* [[Deployment Diagram|Deployment Diagram]]
-* [[Similar Applications|Similar Applications]]
-* [[Architecture|Architecture]]
